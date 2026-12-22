@@ -1,0 +1,7 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env*
+*.log
+packages/nextjs/contracts/deployedContracts.ts
+next-env.d.ts
